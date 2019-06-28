@@ -21,7 +21,7 @@ Basta então, acessar 127.0.0.1:8000 no browser.
 
 # Informações
 
-O tema do trabalho é de um jogo interativo de carros, em que o usuário pode mover um carro em diferentes direções em uma pista, está formada por 3 Curvas de Bezier, podendo alternar a câmera entre duas visões.
+O tema do trabalho é de um jogo interativo de carros, em que o usuário pode mover um carro em diferentes direções em uma pista, podendo alternar a câmera entre duas visões. O carro possui iluminação Phong e a pista é formada por 3 Curvas de Bezier.
 
 O jogo possui duas câmeras, que podem ser substituídas durante o jogo, uma é fixa e mostra toda a pixa, a outra acompanha o carro. 
 
