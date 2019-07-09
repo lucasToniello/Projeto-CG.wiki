@@ -21,7 +21,9 @@ Basta então, acessar 127.0.0.1:8000 no browser.
 
 # Informações
 
-O tema do trabalho é de um jogo interativo de carros, em que o usuário pode mover um carro em diferentes direções em uma pista, podendo alternar a câmera entre duas visões. O carro possui iluminação Phong e a pista é formada por 3 Curvas de Bezier.
+O tema do trabalho é de um jogo interativo de carros, em que o usuário pode mover um carro em diferentes direções em uma pista com o objetivo de completar uma volta na pista no menor tempo possível. O tempo e a forma com o que o jogo foi desenvolvido nos permitiu trabalhar em um jogo relativamente simples mas que ao mesmo tempo tinha uma mínima complexidade que envolvia aspectos relevantes de computação gráfica, como manipulação de movimento, curvas de bezier, shaders e texturas, entre outras.
+
+# Manual
 
 O jogo possui duas câmeras, que podem ser substituídas durante o jogo, uma é fixa e mostra toda a pixa, a outra acompanha o carro. 
 
