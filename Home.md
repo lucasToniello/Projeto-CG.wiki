@@ -36,8 +36,15 @@ Controles:
     - 2: Muda para a câmera perspectiva, posicionada acima do carro
 
 # Desenvolvimento do Projeto
-O projeto foi todo feito em javascript com o auxílio da biblioteca [THREE.js](https://threejs.org/)
+O projeto foi todo feito em javascript com o auxílio da biblioteca [THREE.js](https://threejs.org/).
+Inicialmente o grupo se dividiu de acordo para as 2 primeiras fases do projeto, porém, devido a problemas pessoais nem o Giovanni nem o Natham puderam contribuir muito nas duas últimas partes, e assim a maioria da implementação para a última parte ficou comigo(Lucas).
+O trabalho seguiu em um fluxo decente, com algumas partes demorando mais e algumas menos, a maior dificuldade apresentada porém, foram as funções de colisão, principalmente com a pista. O carregamento de objetos de arquivos e a manipulação de aspectos destes também nos deixou bastante confuso desde a primeira parte.
+
+# Requisitos
+Nosso jogo possui um objeto carro, que já veio com sua própria textura, e que é acompanhado por duas câmeras, uma na frente dele e outra com visão perspectiva acima, além disso também existem 3 objetos que agem como obstáculos e que ficam se movendo automaticamente em determinadas partes da pista, a estes foi adicionada uma textura de madeira. Todos os obstáculos possuem iluminação Phong agindo sobre eles. Com o uso do teclado o usuário pode interagir com o carro, movendo ele para frente, ré e rotacionando ele para os lados, além de ter a opção de mudar a câmera a qualquer momento. Nossa pista foi toda feita com curvas de bézier, como não conseguimos criar um objeto a partir delas, tivemos que simular a coloração da pista com centenas de curvas de bézier.
+
+# Requisitos Extras
+Para melhor funcionalidade do nosso jogo também foram adicionadas detecções de colisão entre o carro e a pista, para evitar que o usuário saia dessa, e do carro com os obstáculos.
 
 # Possíveis continuações futuras
-
-Futuramente o objetivo é aprimorar o visual do trabalho, expandir a pista e adicionar colisão.
+???
