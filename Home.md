@@ -5,9 +5,10 @@ Esse projeto da matéria Computação Gráfica é composto pelos integrantes:
 * Lucas Granja Toniello - R.A.  726560
 * Giovanni Alvarenga Silva - R.A. 726525
 
-Foi usado o [*three.js*](https://threejs.org/) para auxiliar e facilitar a implementação das atividades.
+Para rodar o código é necessário rodar a partir de um servidor HTTP, já que browsers não acessam diretamente arquivos locais. Caso Python3 esteja instalado no computador, basta usar o comando:
+python3 -m http.sever
 
-Para rodar o código é necessário rodar a partir de um servidor HTTP, já que browsers não acessam diretamente arquivos locais. Para tal, pode ser usado um servidor em *Node.Js*:
+Alternadamente, pode ser usado um servidor em *Node.Js*:
 
 `npm install http-server -g`
 
