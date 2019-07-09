@@ -45,7 +45,7 @@ O trabalho seguiu em um fluxo decente, com algumas partes demorando mais e algum
 Nosso jogo possui um objeto carro, que já veio com sua própria textura, e que é acompanhado por duas câmeras, uma na frente dele e outra com visão perspectiva acima, além disso também existem 3 objetos que agem como obstáculos e que ficam se movendo automaticamente em determinadas partes da pista, a estes foi adicionada uma textura de madeira. Todos os obstáculos possuem iluminação Phong agindo sobre eles. Com o uso do teclado o usuário pode interagir com o carro, movendo ele para frente, ré e rotacionando ele para os lados, além de ter a opção de mudar a câmera a qualquer momento. Nossa pista foi toda feita com curvas de bézier, como não conseguimos criar um objeto a partir delas, tivemos que simular a coloração da pista com centenas de curvas de bézier.
 
 # Requisitos Extras
-Para melhor funcionalidade do nosso jogo também foram adicionadas detecções de colisão entre o carro e a pista, para evitar que o usuário saia dessa, e do carro com os obstáculos.
+Para melhor funcionalidade do nosso jogo também foram adicionadas detecções de colisão entre o carro e a pista, para evitar que o usuário saia dessa, e do carro com os obstáculos. Devido a dificuldades, a colisão com a pista não funciona perfeitamente em todas as partes da pista.
 
 # Possíveis continuações futuras
 ???
